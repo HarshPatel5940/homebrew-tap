@@ -5,13 +5,13 @@
 class Stash < Formula
   desc "Encrypted backup for macOS dotfiles, secrets, and configs"
   homepage "https://github.com/harshpatel5940/stash"
-  version "2.3.0"
+  version "2.3.1"
   license "MIT"
   depends_on :macos
 
   on_intel do
-    url "https://github.com/harshpatel5940/stash/releases/download/v2.3.0/stash_2.3.0_darwin_amd64.tar.gz"
-    sha256 "2965810f3fa6679794d7924d5e59e9f16622d416843cb987b70c1ac3d1d80883"
+    url "https://github.com/harshpatel5940/stash/releases/download/v2.3.1/stash_2.3.1_darwin_amd64.tar.gz"
+    sha256 "f9bef51762634d53af81ae78bbd1b4f8275ba2d116d3faccd98e80e990176ba0"
 
     def install
       bin.install "stash"
@@ -24,8 +24,8 @@ class Stash < Formula
     end
   end
   on_arm do
-    url "https://github.com/harshpatel5940/stash/releases/download/v2.3.0/stash_2.3.0_darwin_arm64.tar.gz"
-    sha256 "ce6d81bdbd0587782729051cd5c25762866430474b7d5556ae0fe0deda0cbb81"
+    url "https://github.com/harshpatel5940/stash/releases/download/v2.3.1/stash_2.3.1_darwin_arm64.tar.gz"
+    sha256 "1554642f9731f4e85c3f591de8e13af1965f99114156579eb2f65cf40a686f67"
 
     def install
       bin.install "stash"
